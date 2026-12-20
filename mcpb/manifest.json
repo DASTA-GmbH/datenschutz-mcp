@@ -1,0 +1,34 @@
+{
+  "manifest_version": "0.3",
+  "name": "dasta-datenschutz",
+  "display_name": "DASTA Datenschutz",
+  "version": "0.1.0",
+  "description": "Scan local text and CSV for sensitive data. Share reviewed output only. Requires Docker.",
+  "author": {
+    "name": "DASTA GmbH",
+    "url": "https://www.dasta-gmbh.de/"
+  },
+  "homepage": "https://github.com/DASTA-GmbH/datenschutz-mcp",
+  "license": "Apache-2.0",
+  "user_config": {
+    "inbox": {
+      "type": "directory",
+      "title": "Document folder (read only)",
+      "description": "Select a dedicated folder with a .dasta.json policy. Load the release image into Docker first.",
+      "required": true
+    }
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {
+        "DASTA_INBOX": "${user_config.inbox}"
+      }
+    }
+  }
+}

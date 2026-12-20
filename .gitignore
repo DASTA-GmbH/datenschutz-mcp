@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.env*
+inbox/
+outbox/
+
+/datenschutz-mcp.mcpb
+
+.dasta.json
+!examples/.dasta.json

@@ -1,0 +1,30 @@
+{
+  "terms": [
+    "Lina Beispiel",
+    "Projekt Morgenrot"
+  ],
+  "documents": {
+    "ticket": {
+      "file": "ticket.txt",
+      "approved": {
+        "redact": "ab62962e2296caf94098a142936152ba39b8f3f7704c4e9748f5e27042e8a909",
+        "pseudonymize": "ef6a12404736541f338dbb6314997f2ee5ddee828736c1501ac97cb239c399d3"
+      }
+    },
+    "orders": {
+      "file": "orders.csv",
+      "delimiter": ";",
+      "filter_columns": [
+        "status",
+        "note"
+      ],
+      "approved": {
+        "redact": "80bfca8493e3dcdc9678849b1269066564df4f74c50fdc5c397cda0bfa533471",
+        "pseudonymize": "639ce8d9c8e362457de85a8a2a12325c8555ab18a7a672fdac11cb6834a83794"
+      }
+    },
+    "local": {
+      "file": "review.txt"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.DASTA-GmbH/datenschutz-mcp",
+  "title": "DASTA Datenschutz",
+  "description": "Scan local text and CSV for sensitive data. Share reviewed output only. Requires Docker.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/DASTA-GmbH/datenschutz-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.dasta-gmbh.de/",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/DASTA-GmbH/datenschutz-mcp/releases/download/v0.1.0/datenschutz-mcp.mcpb",
+      "fileSha256": "e88d4258dfdca0ea67c96319ee6a8647e60fecacfd0153d6765bb2bdfbcf7496",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

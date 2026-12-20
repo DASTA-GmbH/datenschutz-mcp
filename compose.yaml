@@ -1,0 +1,15 @@
+services:
+  datenschutz:
+    build: .
+    image: dasta-datenschutz-mcp:0.1.0
+    stdin_open: true
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=128m,mode=1777
+    mem_limit: 384m
+    pids_limit: 128
+    volumes:
+      - ${DATENSCHUTZ_HOST_INBOX:-./examples}:/inbox:ro
