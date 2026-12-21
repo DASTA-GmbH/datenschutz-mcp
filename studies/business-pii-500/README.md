@@ -60,4 +60,6 @@ python3 -m venv .venv
 
 ## Citation and licence
 
-DASTA GmbH (2026). *German Business PII 500*, v1.0. [Source](https://github.com/DASTA-GmbH/datenschutz-mcp/tree/main/studies/business-pii-500). Data, annotations, predictions and results © DASTA GmbH, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the source and note changes. Code under Apache-2.0, see LICENSE and NOTICE. No trademark rights granted.
+DASTA GmbH (2026). *German Business PII 500*, v1.0. Hugging Face. [Dataset DOI 10.57967/hf/12654](https://doi.org/10.57967/hf/12654)
+
+[Source](https://github.com/DASTA-GmbH/datenschutz-mcp/tree/main/studies/business-pii-500). Data, annotations, predictions and results © DASTA GmbH, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the source and note changes. Code under Apache-2.0, see LICENSE and NOTICE. No trademark rights granted.

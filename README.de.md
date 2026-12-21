@@ -10,7 +10,7 @@ Mit dem [Datenschutz-Check im Browser](https://www.dasta-gmbh.de/wissen/datensch
 
 Testen Sie die [lokale Maskierung in n8n](examples/n8n/README.de.md) mit sechs fiktiven Nachrichten. Die [Anleitung](https://www.dasta-gmbh.de/wissen/n8n-daten-maskieren/) zeigt, warum trotz maskierter E-Mail-Adresse ein Name sichtbar bleiben kann. Die JavaScript-Vorlage läuft unabhängig vom MCP-Server.
 
-[German Business PII 500](studies/business-pii-500/) vergleicht zwei Regelsätze und zwei lokale Sprachmodelle an 250 Textpaaren. Testfälle, Vorhersagen und Auswertung stehen zum Nachrechnen bereit. [Studie mit Beispielen und Ergebnissen](https://www.dasta-gmbh.de/wissen/datenschutz-studie/)
+[German Business PII 500](studies/business-pii-500/) vergleicht zwei Regelsätze und zwei lokale Sprachmodelle an 250 Textpaaren. Testfälle, Vorhersagen und Auswertung stehen zum Nachrechnen bereit. [Studie mit Beispielen und Ergebnissen](https://www.dasta-gmbh.de/wissen/datenschutz-studie/) · [DOI des Datensatzes 10.57967/hf/12654](https://doi.org/10.57967/hf/12654)
 
 ### Eine Lieferanfrage mit zwei Nennungen derselben Adresse
 
