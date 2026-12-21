@@ -6,6 +6,8 @@
 
 [Deutsch](README.de.md) · [Examples](examples/) · [Release](https://github.com/DASTA-GmbH/datenschutz-mcp/releases/tag/v0.1.0) · [AI security at DASTA](https://www.dasta-gmbh.de/en/ai-security/) · [Apache 2.0](LICENSE)
 
+Try the [text privacy check in your browser](https://www.dasta-gmbh.de/en/insights/text-privacy-check/) with a fictional example before installing the server. Review the suggested replacements manually. The browser tool does not run the MCP server.
+
 ### One ticket, two mentions of the same address
 
 The fictional [delivery ticket](examples/ticket.txt) contains a project name, a person, a phone number and two occurrences of an email address. With the [example policy](examples/.dasta.json), the local preview for `pseudonymize ticket` shows the delivery delay.

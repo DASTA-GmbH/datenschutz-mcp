@@ -6,6 +6,8 @@
 
 [English](README.md) · [Beispiele](examples/) · [Download](https://github.com/DASTA-GmbH/datenschutz-mcp/releases/tag/v0.1.0) · [KI-Sicherheit bei DASTA](https://www.dasta-gmbh.de/ki-sicherheit/) · [Apache 2.0](LICENSE)
 
+Mit dem [Datenschutz-Check im Browser](https://www.dasta-gmbh.de/wissen/datenschutz-check/) können Sie das Maskieren vor der Installation an einem fiktiven Beispiel ausprobieren. Prüfen Sie die vorgeschlagenen Ersetzungen von Hand. Das Browserwerkzeug läuft unabhängig vom MCP-Server.
+
 ### Eine Lieferanfrage mit zwei Nennungen derselben Adresse
 
 Die [fiktive Anfrage](examples/ticket.txt) enthält einen Projektnamen, einen Personennamen, eine Telefonnummer und zweimal dieselbe E-Mail-Adresse. Mit den [Beispielregeln](examples/.dasta.json) zeigt die Vorschau für `pseudonymize ticket` den folgenden Text.
