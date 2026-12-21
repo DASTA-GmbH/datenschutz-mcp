@@ -1,0 +1,9 @@
+DASTA GmbH, Mannheim, 2026. Code and workflow structure under Apache-2.0.
+The JavaScript detector adapts benchmark/browser.cjs with local IPv6 checks,
+trimmed field ends and per-message placeholders.
+
+Embedded messages from DASTA German Business Text Masking Pilot v1.0,
+DASTA GmbH, 2026, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/datasets/Dasta-GmbH/german-business-text-masking
+Selected DE-09, DE-13, DE-18, DE-23, DE-07 and DE-29 in that order.
+Only the text fields are included. Results contain masked excerpts.

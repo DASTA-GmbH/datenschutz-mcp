@@ -8,6 +8,8 @@
 
 Mit dem [Datenschutz-Check im Browser](https://www.dasta-gmbh.de/wissen/datenschutz-check/) können Sie das Maskieren vor der Installation an einem fiktiven Beispiel ausprobieren. Prüfen Sie die vorgeschlagenen Ersetzungen von Hand. Das Browserwerkzeug läuft unabhängig vom MCP-Server.
 
+Testen Sie die [lokale Maskierung in n8n](examples/n8n/README.de.md) mit sechs fiktiven Nachrichten. Die [Anleitung](https://www.dasta-gmbh.de/wissen/n8n-daten-maskieren/) zeigt, warum trotz maskierter E-Mail-Adresse ein Name sichtbar bleiben kann. Die JavaScript-Vorlage läuft unabhängig vom MCP-Server.
+
 ### Eine Lieferanfrage mit zwei Nennungen derselben Adresse
 
 Die [fiktive Anfrage](examples/ticket.txt) enthält einen Projektnamen, einen Personennamen, eine Telefonnummer und zweimal dieselbe E-Mail-Adresse. Mit den [Beispielregeln](examples/.dasta.json) zeigt die Vorschau für `pseudonymize ticket` den folgenden Text.

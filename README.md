@@ -8,6 +8,8 @@
 
 Try the [text privacy check in your browser](https://www.dasta-gmbh.de/en/insights/text-privacy-check/) with a fictional example before installing the server. Review the suggested replacements manually. The browser tool does not run the MCP server.
 
+Try the [local n8n masking workflow](examples/n8n/README.md) with six fictional messages. The [step-by-step guide](https://www.dasta-gmbh.de/en/insights/n8n-data-masking/) shows why a masked email can leave a name exposed. The JavaScript example runs independently of the MCP server.
+
 ### One ticket, two mentions of the same address
 
 The fictional [delivery ticket](examples/ticket.txt) contains a project name, a person, a phone number and two occurrences of an email address. With the [example policy](examples/.dasta.json), the local preview for `pseudonymize ticket` shows the delivery delay.

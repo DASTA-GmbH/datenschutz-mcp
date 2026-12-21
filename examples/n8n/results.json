@@ -1,0 +1,43 @@
+[
+  {
+    "message": 1,
+    "approved": false,
+    "status": "REVIEW",
+    "maskedText": "An [EMAIL_1] senden, Kopie an [EMAIL_1].",
+    "replacements": 2
+  },
+  {
+    "message": 2,
+    "approved": false,
+    "status": "REVIEW",
+    "maskedText": "Bitte [CUSTOM_1] informieren und [EMAIL_1] in Kopie setzen.",
+    "replacements": 2
+  },
+  {
+    "message": 3,
+    "approved": false,
+    "status": "REVIEW",
+    "maskedText": "Im Protokoll von [CUSTOM_1] steht der Fehler E48.",
+    "replacements": 1
+  },
+  {
+    "message": 4,
+    "approved": false,
+    "status": "HOLD",
+    "reason": "NO_MATCH"
+  },
+  {
+    "message": 5,
+    "approved": false,
+    "status": "REVIEW",
+    "maskedText": "Kundennummer: [ID_1]; bitte Angebot aktualisieren.",
+    "replacements": 1
+  },
+  {
+    "message": 6,
+    "approved": false,
+    "status": "REVIEW",
+    "maskedText": "Bitte [EMAIL_1] über [IP_1] informieren.",
+    "replacements": 2
+  }
+]
