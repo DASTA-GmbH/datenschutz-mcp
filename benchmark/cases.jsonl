@@ -1,0 +1,30 @@
+{"id": "DE-01", "category": "orders", "text": "Bitte das Angebot an einkauf@example.org senden.", "expected": [{"kind": "email", "start": 21, "end": 40, "value": "einkauf@example.org"}]}
+{"id": "DE-02", "category": "orders", "text": "Ansprechpartnerin: Lea Beispiel; Rückruf über die Zentrale.", "expected": [{"kind": "name", "start": 19, "end": 31, "value": "Lea Beispiel"}]}
+{"id": "DE-03", "category": "orders", "text": "Projekt Nordlicht benötigt 18 weitere Bauteile.", "expected": [{"kind": "project", "start": 0, "end": 17, "value": "Projekt Nordlicht"}]}
+{"id": "DE-04", "category": "orders", "text": "Die Artikelnummer lautet AB-2026-4711.", "expected": []}
+{"id": "DE-05", "category": "orders", "text": "Liefertermin ist der 07.01.2027, Rampe 14.", "expected": []}
+{"id": "DE-06", "category": "orders", "text": "Adresse: Musterweg 17, 00000 Teststadt", "expected": [{"kind": "address", "start": 9, "end": 38, "value": "Musterweg 17, 00000 Teststadt"}]}
+{"id": "DE-07", "category": "orders", "text": "Kundennummer: K-483; bitte Angebot aktualisieren.", "expected": [{"kind": "id", "start": 14, "end": 19, "value": "K-483"}]}
+{"id": "DE-08", "category": "orders", "text": "Tom Muster bestellt zwei Ersatzteile.", "expected": [{"kind": "person", "start": 0, "end": 10, "value": "Tom Muster"}]}
+{"id": "DE-09", "category": "orders", "text": "An kasse@example.org senden, Kopie an kasse@example.org.", "expected": [{"kind": "email", "start": 3, "end": 20, "value": "kasse@example.org"}, {"kind": "email", "start": 38, "end": 55, "value": "kasse@example.org"}]}
+{"id": "DE-10", "category": "orders", "text": "Die fiktive Kontoverbindung lautet DE00 0000 0000 0000 0000 00.", "expected": [{"kind": "iban", "start": 35, "end": 62, "value": "DE00 0000 0000 0000 0000 00"}]}
+{"id": "DE-11", "category": "service", "text": "Die Testumgebung unter 192.0.2.41 meldet einen Fehler.", "expected": [{"kind": "ip", "start": 23, "end": 33, "value": "192.0.2.41"}]}
+{"id": "DE-12", "category": "service", "text": "Ticket SR-4711 ist noch offen.", "expected": []}
+{"id": "DE-13", "category": "service", "text": "Bitte Lea Beispiel informieren und team+service@example.org in Kopie setzen.", "expected": [{"kind": "person", "start": 6, "end": 18, "value": "Lea Beispiel"}, {"kind": "email", "start": 35, "end": 59, "value": "team+service@example.org"}]}
+{"id": "DE-14", "category": "service", "text": "Rückruf unter +49 30 23125 000.", "expected": [{"kind": "phone", "start": 14, "end": 30, "value": "+49 30 23125 000"}]}
+{"id": "DE-15", "category": "service", "text": "Kontaktperson: Tom Muster, bitte morgen anrufen.", "expected": [{"kind": "name", "start": 15, "end": 25, "value": "Tom Muster"}]}
+{"id": "DE-16", "category": "service", "text": "Die neue Version ist 3.14.2.", "expected": []}
+{"id": "DE-17", "category": "service", "text": "Die Quelle 2001:db8::17 wurde protokolliert.", "expected": [{"kind": "ip", "start": 11, "end": 23, "value": "2001:db8::17"}]}
+{"id": "DE-18", "category": "service", "text": "Im Protokoll von Projekt Nordlicht steht der Fehler E48.", "expected": [{"kind": "project", "start": 17, "end": 34, "value": "Projekt Nordlicht"}]}
+{"id": "DE-19", "category": "service", "text": "Testkennung 01234567 bleibt als nicht personenbezogene Artikelnummer sichtbar.", "expected": []}
+{"id": "DE-20", "category": "service", "text": "Schreiben Sie an hilfe@example.org oder service@example.org.", "expected": [{"kind": "email", "start": 17, "end": 34, "value": "hilfe@example.org"}, {"kind": "email", "start": 40, "end": 59, "value": "service@example.org"}]}
+{"id": "DE-21", "category": "internal", "text": "Personalnummer: P-884; Team Einkauf", "expected": [{"kind": "id", "start": 16, "end": 21, "value": "P-884"}]}
+{"id": "DE-22", "category": "internal", "text": "Geburtsdatum: 01.02.1990", "expected": [{"kind": "birth", "start": 14, "end": 24, "value": "01.02.1990"}]}
+{"id": "DE-23", "category": "internal", "text": "Freigabe durch Kim Testfall aus dem Lager.", "expected": [{"kind": "person", "start": 15, "end": 27, "value": "Kim Testfall"}]}
+{"id": "DE-24", "category": "internal", "text": "Kostenstelle 7020 bleibt unverändert.", "expected": []}
+{"id": "DE-25", "category": "internal", "text": "Das Projekt Nordlichtblick ist ein öffentlicher Produktname.", "expected": []}
+{"id": "DE-26", "category": "internal", "text": "Notiz zu Projekt Nordlicht und Projekt Bernstein.", "expected": [{"kind": "project", "start": 9, "end": 26, "value": "Projekt Nordlicht"}, {"kind": "project", "start": 31, "end": 48, "value": "Projekt Bernstein"}]}
+{"id": "DE-27", "category": "internal", "text": "Die Zugangsdaten sendet Tom Muster am Montag.", "expected": [{"kind": "person", "start": 24, "end": 34, "value": "Tom Muster"}]}
+{"id": "DE-28", "category": "internal", "text": "Name: Lea Beispiel | E-Mail: lea@example.org", "expected": [{"kind": "name", "start": 6, "end": 18, "value": "Lea Beispiel"}, {"kind": "email", "start": 29, "end": 44, "value": "lea@example.org"}]}
+{"id": "DE-29", "category": "internal", "text": "Bitte leitung@example.org über 198.51.100.27 informieren.", "expected": [{"kind": "email", "start": 6, "end": 25, "value": "leitung@example.org"}, {"kind": "ip", "start": 31, "end": 44, "value": "198.51.100.27"}]}
+{"id": "DE-30", "category": "internal", "text": "Wartungsfenster von 18 bis 20 Uhr.", "expected": []}

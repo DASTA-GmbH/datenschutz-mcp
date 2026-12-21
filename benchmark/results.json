@@ -1,0 +1,802 @@
+{
+  "browser-default": {
+    "counts": {
+      "tp": 18,
+      "fp": 3,
+      "fn": 10
+    },
+    "precision": 0.8571428571428571,
+    "recall": 0.6428571428571429,
+    "by_category": {
+      "orders": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 2
+      },
+      "service": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 3
+      },
+      "internal": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 5
+      }
+    },
+    "details": {
+      "DE-01": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-02": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-03": {
+        "missed": [
+          [
+            0,
+            17
+          ]
+        ],
+        "extra": []
+      },
+      "DE-04": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-05": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-06": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-07": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-08": {
+        "missed": [
+          [
+            0,
+            10
+          ]
+        ],
+        "extra": []
+      },
+      "DE-09": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-10": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-11": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-12": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-13": {
+        "missed": [
+          [
+            6,
+            18
+          ]
+        ],
+        "extra": []
+      },
+      "DE-14": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-15": {
+        "missed": [
+          [
+            15,
+            25
+          ]
+        ],
+        "extra": [
+          [
+            15,
+            48
+          ]
+        ]
+      },
+      "DE-16": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-17": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-18": {
+        "missed": [
+          [
+            17,
+            34
+          ]
+        ],
+        "extra": []
+      },
+      "DE-19": {
+        "missed": [],
+        "extra": [
+          [
+            12,
+            20
+          ]
+        ]
+      },
+      "DE-20": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-21": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-22": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-23": {
+        "missed": [
+          [
+            15,
+            27
+          ]
+        ],
+        "extra": []
+      },
+      "DE-24": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-25": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-26": {
+        "missed": [
+          [
+            9,
+            26
+          ],
+          [
+            31,
+            48
+          ]
+        ],
+        "extra": []
+      },
+      "DE-27": {
+        "missed": [
+          [
+            24,
+            34
+          ]
+        ],
+        "extra": []
+      },
+      "DE-28": {
+        "missed": [
+          [
+            6,
+            18
+          ]
+        ],
+        "extra": [
+          [
+            6,
+            19
+          ]
+        ]
+      },
+      "DE-29": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-30": {
+        "missed": [],
+        "extra": []
+      }
+    }
+  },
+  "mcp-default": {
+    "counts": {
+      "tp": 18,
+      "fp": 4,
+      "fn": 10
+    },
+    "precision": 0.8181818181818182,
+    "recall": 0.6428571428571429,
+    "by_category": {
+      "orders": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 2
+      },
+      "service": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 3
+      },
+      "internal": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 5
+      }
+    },
+    "details": {
+      "DE-01": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-02": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-03": {
+        "missed": [
+          [
+            0,
+            17
+          ]
+        ],
+        "extra": []
+      },
+      "DE-04": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-05": {
+        "missed": [],
+        "extra": [
+          [
+            21,
+            31
+          ]
+        ]
+      },
+      "DE-06": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-07": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-08": {
+        "missed": [
+          [
+            0,
+            10
+          ]
+        ],
+        "extra": []
+      },
+      "DE-09": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-10": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-11": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-12": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-13": {
+        "missed": [
+          [
+            6,
+            18
+          ]
+        ],
+        "extra": []
+      },
+      "DE-14": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-15": {
+        "missed": [
+          [
+            15,
+            25
+          ]
+        ],
+        "extra": [
+          [
+            15,
+            48
+          ]
+        ]
+      },
+      "DE-16": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-17": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-18": {
+        "missed": [
+          [
+            17,
+            34
+          ]
+        ],
+        "extra": []
+      },
+      "DE-19": {
+        "missed": [],
+        "extra": [
+          [
+            12,
+            20
+          ]
+        ]
+      },
+      "DE-20": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-21": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-22": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-23": {
+        "missed": [
+          [
+            15,
+            27
+          ]
+        ],
+        "extra": []
+      },
+      "DE-24": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-25": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-26": {
+        "missed": [
+          [
+            9,
+            26
+          ],
+          [
+            31,
+            48
+          ]
+        ],
+        "extra": []
+      },
+      "DE-27": {
+        "missed": [
+          [
+            24,
+            34
+          ]
+        ],
+        "extra": []
+      },
+      "DE-28": {
+        "missed": [
+          [
+            6,
+            18
+          ]
+        ],
+        "extra": [
+          [
+            6,
+            19
+          ]
+        ]
+      },
+      "DE-29": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-30": {
+        "missed": [],
+        "extra": []
+      }
+    }
+  },
+  "browser-custom": {
+    "counts": {
+      "tp": 25,
+      "fp": 4,
+      "fn": 3
+    },
+    "precision": 0.8620689655172413,
+    "recall": 0.8928571428571429,
+    "by_category": {
+      "orders": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "service": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 1
+      },
+      "internal": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 2
+      }
+    },
+    "details": {
+      "DE-01": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-02": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-03": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-04": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-05": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-06": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-07": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-08": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-09": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-10": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-11": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-12": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-13": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-14": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-15": {
+        "missed": [
+          [
+            15,
+            25
+          ]
+        ],
+        "extra": [
+          [
+            15,
+            48
+          ]
+        ]
+      },
+      "DE-16": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-17": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-18": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-19": {
+        "missed": [],
+        "extra": [
+          [
+            12,
+            20
+          ]
+        ]
+      },
+      "DE-20": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-21": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-22": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-23": {
+        "missed": [
+          [
+            15,
+            27
+          ]
+        ],
+        "extra": []
+      },
+      "DE-24": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-25": {
+        "missed": [],
+        "extra": [
+          [
+            4,
+            21
+          ]
+        ]
+      },
+      "DE-26": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-27": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-28": {
+        "missed": [
+          [
+            6,
+            18
+          ]
+        ],
+        "extra": [
+          [
+            6,
+            19
+          ]
+        ]
+      },
+      "DE-29": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-30": {
+        "missed": [],
+        "extra": []
+      }
+    }
+  },
+  "mcp-custom": {
+    "counts": {
+      "tp": 25,
+      "fp": 5,
+      "fn": 3
+    },
+    "precision": 0.8333333333333334,
+    "recall": 0.8928571428571429,
+    "by_category": {
+      "orders": {
+        "tp": 9,
+        "fp": 1,
+        "fn": 0
+      },
+      "service": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 1
+      },
+      "internal": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 2
+      }
+    },
+    "details": {
+      "DE-01": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-02": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-03": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-04": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-05": {
+        "missed": [],
+        "extra": [
+          [
+            21,
+            31
+          ]
+        ]
+      },
+      "DE-06": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-07": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-08": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-09": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-10": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-11": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-12": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-13": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-14": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-15": {
+        "missed": [
+          [
+            15,
+            25
+          ]
+        ],
+        "extra": [
+          [
+            15,
+            48
+          ]
+        ]
+      },
+      "DE-16": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-17": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-18": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-19": {
+        "missed": [],
+        "extra": [
+          [
+            12,
+            20
+          ]
+        ]
+      },
+      "DE-20": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-21": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-22": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-23": {
+        "missed": [
+          [
+            15,
+            27
+          ]
+        ],
+        "extra": []
+      },
+      "DE-24": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-25": {
+        "missed": [],
+        "extra": [
+          [
+            4,
+            21
+          ]
+        ]
+      },
+      "DE-26": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-27": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-28": {
+        "missed": [
+          [
+            6,
+            18
+          ]
+        ],
+        "extra": [
+          [
+            6,
+            19
+          ]
+        ]
+      },
+      "DE-29": {
+        "missed": [],
+        "extra": []
+      },
+      "DE-30": {
+        "missed": [],
+        "extra": []
+      }
+    }
+  }
+}
