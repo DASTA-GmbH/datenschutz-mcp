@@ -29,11 +29,15 @@ The expected array identifies [start, end) character offsets, values and illustr
 | MCP filter | 18 | 4 | 10 | 81.8% | 64.3% |
 | MCP filter with terms | 25 | 5 | 3 | 83.3% | 89.3% |
 
+[Compare exact, extra and missed spans across all four runs](https://www.dasta-gmbh.de/en/insights/text-masking-benchmark/)
+
 ## Interpretation · Deutsch
 
 In 30 synthetischen Geschäftstexten sind 28 Stellen markiert. Gezählt wird nur eine exakte Übereinstimmung der Grenzen. In DE-15 wird zusätzlich die Bitte um Rückruf maskiert, in DE-28 ein Leerzeichen. Der frei genannte Name in DE-23 bleibt lesbar. Die vier vorab bekannten Begriffe erhöhen die Trefferzahl, führen aber in DE-25 zu einem zusätzlichen Teiltreffer im Produktnamen. Beide Filter verwenden ähnliche Regeln. Die Stichprobe ist klein, gezielt konstruiert und nicht unabhängig annotiert. Die Ergebnisse sind kein Nachweis einer vollständigen Anonymisierung. [Browserwerkzeug](https://www.dasta-gmbh.de/wissen/datenschutz-check/)
 
 This is a small, deliberately challenging, AI-assisted fixture set with a single annotation scheme, no independent annotation review and related detection rules. It is not representative of a population, an anonymity guarantee or a general product ranking. Review every document manually.
+
+[Exakte, zusätzliche und verfehlte Treffer der vier Testläufe vergleichen](https://www.dasta-gmbh.de/wissen/datenschutz-benchmark/)
 
 ## Attribution
 

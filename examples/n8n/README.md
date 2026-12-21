@@ -17,6 +17,8 @@ Try a local review step before sharing a message with an AI tool. Use self-hoste
 | 5 · DE-07 | The labelled customer number becomes `[ID_1]` |
 | 6 · DE-29 | An email and IPv4 address are masked |
 
+[Try a custom term and check the fourth message again](https://www.dasta-gmbh.de/en/insights/n8n-data-masking/)
+
 ## What the status means
 
 Five REVIEW drafts, eight replacements and one HOLD. Every item has `approved: false`. REVIEW is a draft that someone must inspect. HOLD omits the text when no pattern matches, the input is invalid or scanning fails. There is no approval action. Never forward the results to an AI service automatically. An unlisted name can remain visible next to a masked email. A project term can remove part of a public product name.

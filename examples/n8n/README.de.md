@@ -23,6 +23,8 @@ Fünf Prüffassungen, acht Ersetzungen und eine zurückgehaltene Nachricht. Alle
 
 Die Vorlage nutzt angepasste JavaScript-Regeln aus dem Benchmark und läuft unabhängig vom Python-Filter und der Freigabelogik des MCP-Servers. Sie prüft typische Muster für E-Mail, Telefon, IP und IBAN aus Deutschland, Österreich und der Schweiz sowie beschriftete Felder und eigene Begriffe. Gleiche Treffer eines Typs erhalten innerhalb einer Nachricht denselben Platzhalter. Die Nummerierung beginnt pro Nachricht von vorn. Die Zuordnungstabelle wird nicht ausgegeben.
 
+[Einen eigenen Begriff ergänzen und die vierte Nachricht erneut prüfen](https://www.dasta-gmbh.de/wissen/n8n-daten-maskieren/)
+
 ## Grenzen des Tests
 
 Verwenden Sie ausschließlich fiktive Daten. Ändern Sie die Beispieltexte oder übergeben Sie an **Mask local text** je Element einen Text in `json.text`. Pro Lauf sind bis zu 100 Nachrichten mit je 8.000 UTF-16-Codeeinheiten möglich. Bis zu 32 eigene Begriffe mit jeweils 1 bis 128 Codeeinheiten sind zulässig. Eine ungültige Konfiguration oder eine zu große Anzahl von Nachrichten stoppt den Lauf. Zusatzfelder und Anhänge fehlen in der Endausgabe.
