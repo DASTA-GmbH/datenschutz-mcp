@@ -1,0 +1,70 @@
+{
+  "ai4privacy": {
+    "EMAIL": {
+      "full": 0,
+      "none": 197,
+      "partial": 103
+    },
+    "PERSON": {
+      "full": 0,
+      "none": 267,
+      "partial": 33
+    },
+    "PHONE": {
+      "full": 167,
+      "none": 51,
+      "partial": 82
+    }
+  },
+  "browser": {
+    "EMAIL": {
+      "full": 300,
+      "none": 0,
+      "partial": 0
+    },
+    "PERSON": {
+      "full": 150,
+      "none": 150,
+      "partial": 0
+    },
+    "PHONE": {
+      "full": 300,
+      "none": 0,
+      "partial": 0
+    }
+  },
+  "mcp": {
+    "EMAIL": {
+      "full": 300,
+      "none": 0,
+      "partial": 0
+    },
+    "PERSON": {
+      "full": 150,
+      "none": 150,
+      "partial": 0
+    },
+    "PHONE": {
+      "full": 300,
+      "none": 0,
+      "partial": 0
+    }
+  },
+  "openmed": {
+    "EMAIL": {
+      "full": 0,
+      "none": 2,
+      "partial": 298
+    },
+    "PERSON": {
+      "full": 42,
+      "none": 66,
+      "partial": 192
+    },
+    "PHONE": {
+      "full": 125,
+      "none": 0,
+      "partial": 175
+    }
+  }
+}

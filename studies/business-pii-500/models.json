@@ -1,0 +1,20 @@
+{
+  "openmed": {
+    "repo": "OpenMed/OpenMed-PII-German-BiomedELECTRA-Base-110M-v1-onnx-android",
+    "revision": "bd99af26577b7efc86790b36cbf90e43468f098c",
+    "files": {
+      "config.json": "453dfe95b69f4d94a7dfc634ab3c9e69990eaddb2fffad7e290d5b23609747df",
+      "model.onnx": "abf477ff9739ddb05f6f4bb3b4ddfc0969709318b3b751d3de4468cc5def24f2",
+      "tokenizer.json": "87067b1fb18dcd7dd9c89a9168a096a0ae7a46f99a025998b343c009e0c756d2"
+    }
+  },
+  "ai4privacy": {
+    "repo": "ai4privacy/llama-ai4privacy-multilingual-categorical-anonymiser-openpii",
+    "revision": "83ef30d5e7c9d113ad80ce745b564cdd2320c5d5",
+    "files": {
+      "config.json": "2d658bd91c0f0cae9317cfd26184e0dd2acbaefa1bd27f2a7fae5e76f02f6463",
+      "onnx/model.onnx": "952d52e981d1e2acaff9dc80e746b1aa3a865812ce137f5e8fb0ebd2ad22ebfc",
+      "tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30"
+    }
+  }
+}

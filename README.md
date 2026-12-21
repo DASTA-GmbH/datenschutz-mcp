@@ -10,6 +10,8 @@ Try the [text privacy check in your browser](https://www.dasta-gmbh.de/en/insigh
 
 Try the [local n8n masking workflow](examples/n8n/README.md) with six fictional messages. The [step-by-step guide](https://www.dasta-gmbh.de/en/insights/n8n-data-masking/) shows why a masked email can leave a name exposed. The JavaScript example runs independently of the MCP server.
 
+[German Business PII 500](studies/business-pii-500/) compares two rule sets and two local token classifiers on 250 matched pairs. Includes test cases, predictions and reproducible scoring.
+
 ### One ticket, two mentions of the same address
 
 The fictional [delivery ticket](examples/ticket.txt) contains a project name, a person, a phone number and two occurrences of an email address. With the [example policy](examples/.dasta.json), the local preview for `pseudonymize ticket` shows the delivery delay.
