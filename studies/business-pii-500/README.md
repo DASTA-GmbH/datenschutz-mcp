@@ -18,6 +18,8 @@ configs:
 
 **Deutsch.** 500 synthetische Kurztexte bilden 250 Paare. 50 Grundtexte aus Einkauf, Service, Logistik, Buchhaltung und Projektarbeit werden jeweils mit fünf Kontaktvarianten kombiniert. Feld und Fließtext enthalten dieselben Angaben. Gemessen wird, ob ein Verfahren die vereinbarten Textstellen exakt trifft. In diesem Versuch übersahen beide DASTA-Regelsätze sämtliche frei formulierten Namen. Die Modelle lieferten vielfach Teiltreffer. Die Versuche messen weder eine vollständige Anonymisierung noch die Erkennungsleistung im Alltag.
 
+[Studie mit Beispielen und Ergebnissen](https://www.dasta-gmbh.de/wissen/datenschutz-studie/) · [Study with examples and results](https://www.dasta-gmbh.de/en/insights/privacy-study/)
+
 ## Study design
 
 The only test split contains records with id, pair (1–250), template (1–50), group, layout (fields/prose), text, and expected. Each expected entry contains kind, start (inclusive), end (exclusive) and value. Offsets refer to Python Unicode characters. All fixture characters are in the BMP. Empty lists are deliberate negative controls. Example identifiers and contact details are fictional. Names can coincide with real ones by chance. Email domains are reserved examples. Numbers use the [German regulator's fictional ranges](https://bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/DramaNumbers/artikel.html). Do not contact them.
