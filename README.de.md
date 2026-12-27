@@ -39,6 +39,14 @@ docker compose run --rm -T datenschutz redact local
 
 Der letzte Befehl zeigt ein **nicht freigegebenes** Beispiel im lokalen Terminal. Der Name ist maskiert. Der Hinweis auf die einzige Nachtschicht kann trotzdem verraten, wer gemeint ist. Über MCP liefert `local` Trefferzahlen und verweigert den Textzugriff. Auch lokale Vorschauen können vertrauliche Informationen enthalten. Vermeiden Sie deshalb Terminalprotokolle und geteilte Bildschirme.
 
+### Drei Pumpen melden E48. Wer könnte die Schichtleiterin erkennen?
+
+Prüfen Sie die fiktive [Servicemail zum Fehler E48](https://www.dasta-gmbh.de/wissen/datenschutz-uebung/) im Browser. Ohne eigene Begriffe ersetzt der Textcheck dieselbe Adresse zweimal. Tragen Sie `Mira Beispiel` und `Nordlicht` in getrennte Zeilen ein. Jetzt ersetzt der Browser vier Stellen. Wer im Werk arbeitet, könnte die einzige Schichtleiterin trotzdem erkennen.
+
+Formulieren Sie die Frage ohne Person, Werk und Projekt. „Seit gestern melden drei Pumpen E48. Welche Angaben brauchen wir zuerst?“ Erfragen Sie Hersteller und Modell, bevor Sie den Code deuten.
+
+Prüfen Sie die MCP-Freigabe getrennt. Rufen Sie mit `{"document":"local"}` erst `scan_document` und dann `redact_document` auf. Erwarten Sie Trefferzahlen und danach eine Fehlermeldung wegen der fehlenden Freigabe. Der Hinweis auf die Nachtschicht darf in keiner der beiden Antworten stehen.
+
 ## Fertiges Docker-Image und Desktop-Paket
 
 Laden Sie das Image für Linux AMD64 aus dem [GitHub-Release](https://github.com/DASTA-GmbH/datenschutz-mcp/releases/tag/v0.1.0) und importieren Sie es mit `docker load -i datenschutz-mcp-0.1.0-linux-amd64.tar.gz`. Alternativ können Sie das Image direkt beziehen und den erwarteten lokalen Namen setzen.

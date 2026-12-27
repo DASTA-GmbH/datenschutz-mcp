@@ -39,6 +39,14 @@ docker compose run --rm -T datenschutz redact local
 
 The last command previews an **unapproved** example on your terminal. Look for “only night shift”. Even with the name masked, a coworker might recognise the person. The MCP client can request counts for `local` but gets an error when requesting its text. CLI previews can contain sensitive data. Use a private terminal and keep output out of logs.
 
+### Three pumps show E48. Can a colleague still identify the supervisor?
+
+Try the fictional [E48 service email](https://www.dasta-gmbh.de/en/insights/data-privacy-exercise/) in the browser check. With no custom terms it replaces the same address twice. Add `Mira Example` and `Northern Lights` on separate lines. The browser now replaces four spans, yet the plant and the unique role still point to one person.
+
+Rewrite the request without the person, site or project. “Three pumps have shown E48 since yesterday. What details should we collect first?” Ask for the manufacturer and model before interpreting E48.
+
+Test the MCP boundary separately. Pass `{"document":"local"}` to `scan_document`, then to `redact_document`. Expect counts followed by an approval error. Neither response should contain the night shift detail.
+
 ### Prebuilt image and desktop bundle
 
 For Linux AMD64, load the image archive from the [release](https://github.com/DASTA-GmbH/datenschutz-mcp/releases/tag/v0.1.0) with `docker load -i datenschutz-mcp-0.1.0-linux-amd64.tar.gz`. Or use GitHub Container Registry and set the local tag expected by the supplied launchers.
